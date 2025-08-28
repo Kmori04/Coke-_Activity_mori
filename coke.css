@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+}
+.logo img{
+  height: 100px;
+  width: 100px;
+  left: 8%;
+  bottom: 28%;
+  position: absolute;
+  border-radius: 50%;
+}
+.navigation_header{
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  padding: 4%;
+  color: white;
+}
+.navigation{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+  list-style-type: none; 
+}
+.home{
+  text-decoration: none;
+  color: red;
+}
+
+.Menu{
+  text-decoration: none;
+  color: red;
+}
+.What{
+  text-decoration: none;
+  color: red;
+}
+.Contact{
+  text-decoration: none;
+  color: red;
+}
+.hero {
+  position: relative;
+  height: 100vh;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
+.circle {
+  width: 800px;
+  height: 800px;
+  background: #ff0000;
+  border-radius: 100%;
+  position: absolute;
+  bottom: -5%;
+  right: -10%;
+  z-index: 1;
+  
+}
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 500px;
+  bottom: 15%;
+}
+.content h1 {
+  font-size: 3rem;
+  color: #222;
+}
+.content p {
+  margin: 20px 0;
+  font-size: 1.2rem;
+  color: #555;
+}
+button {
+  background: #ff0000;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 25px;
+}
+.coke-can {
+  position: absolute;
+  right: 7%;
+  bottom: 37%;
+  height: 605px;
+  width: 450px;
+  z-index: 2;
+}
